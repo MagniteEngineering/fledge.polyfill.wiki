@@ -81,7 +81,7 @@ When a "user" lands on a "seller's" page, this API method will allow them to run
 
 #### Auction Flow Diagram
 
-![Auction flow diagram](https://imgur.com/Almyvkd)
+![Auction flow diagram](https://i.imgur.com/Almyvkd.png)
 
 #### Validation
 

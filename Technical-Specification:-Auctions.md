@@ -81,7 +81,7 @@ When a "user" lands on a "seller's" page, this API method will allow them to run
 
 #### Auction Flow Diagram
 
-![Auction flow diagram](https://lh3.googleusercontent.com/B5oDLJQY4adHclDq_lcOoE9NlfSgvwo4Qqb719WSSaNQ-GbNoZUobEuUUQq2AoIpTZCqzzVHDJv2GW-ZuOq0aHVj5A-2-FervC5LvPs0gHSTBK_FH9608XnS15VwX4g9KrWrztErKO15bNRgoUzusNy3vkuNKqKP_d4TicHVOsz0iNZI9eC8KUlv8UeSTMnch7oaqJatc29Dv_al5D8Od56Id__X_cr_YvSAukmmx4uMagYKxIeHe8fhZ6IcTIl_BlylJBXeiIQmkc5_uMwS5XUuWpAaSumjWQexmXbclM2B1L_TYsl7o1-ZkwtNe5tnWHFcPSXMJqk8BM-A-1ZPyV9J7nLoSwv-06HgMymwi7iF50XuI2VWGlPvoo8ZJvMfAM7Kkg9QVbXiCoilWE9ES-eTLLQRvL78QqBJEXGLFx5ppPyNpCNK53It1qhHvJmCguSkjvP7frDAB5hSZ6m8njG9OPOEGYZ9ws_vePvzZ-xhlRt7MVo01mYZaiR8tn9l1Vjq354NQnPs7NGE0wENPWOsI06RTXC_z4-NmGh56YNHVBXiBrFEjzAyjJmNMUgLeqOU1HvOZbKJTUtIc-6LKlxnm5kfLHngVUm7Wpm6K742U-BlfySEOc636eKlr0f9JxH1dK277IpB5mF4CyoaqBCOLTvSBEChraIcVr-BkAZVpPq5wZwQsG-dwc8wY4Z610x3jmlXHAksKN2D1MCKRjA=w900-h633-no?authuser=0)
+![Auction flow diagram](https://imgur.com/Almyvkd)
 
 #### Validation
 

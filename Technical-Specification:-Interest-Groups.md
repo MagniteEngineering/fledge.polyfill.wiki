@@ -103,7 +103,7 @@ When a "user" lands on a "buyer's" page, this API method will allow them to crea
 
 #### Join Flow Diagram
 
-![Interest Group join flow diagram](https://lh3.googleusercontent.com/Z4cYjoJ61ZpZ0qFTb9v-QvA4xBA1qsrCWdk3zhtsYR-AcDTB5xm6QTBGrZh3JcEPI5eMqtCff1PMPe_QKel-RMDw5V8aFVOYJSW0wSrELUd0iG3T7DTVPoW7mXJTHC301NAlqVKtWs6pPi4lzioGT4euU4LuSrsPyHx0e_JojeWSzz-t5c_8nH1Ons8owjjLwrDRkje4lTA3kFfSG5-ZYNBI6fiPMxQfOSNGqx2ol3hfW1myl3t7oVJ-mlWaWAHKeB1OvvKOgpeHrkHUmfZNs9Omqv_cw-yhGTN2P76INSLeHeMDeacWXvdxiofFKmOy1t1lPhoPWt1Iv5wUaGQCB_wmU0m01Gc30znvCwcoTijjyFdgG-MIrfWGf0K--v0Rj2czjJwi553nWc7uLaVzVGxejPNDwmc2XnSZyxMV9vAYufiI-ygM7R-BYea_52sM5sJPTqKQzifuXXV0anLt5qyUbIADBVEREf5JY9xj1mWGmz3wuAG4zXhdAoUhGBvzWucmrn5eMnUQimURuikH0b5qOsgGXYt17wbT-q8zkP4yUYIE-MsjzNAoUrGKPESz1Lj_4sA_n0rnvGrGGLCM2qmrfMfuEnvsJuQjkoZLVTXWOuj6NksRF-i1E80f8VtW4-QAkDNPmY09l25F03l5YVIVxzNWJIisb4bCtOFSY59IkKW5sfDLeSjBAuB4C62RdMOM5PZify0bmzkucojN5PE=w900-h591-no?authuser=0)
+![Interest Group join flow diagram](https://i.imgur.com/MvsZLL4.png)
 
 #### Validation
 
@@ -146,7 +146,7 @@ The complementary API to leave an interest group. This can be called from within
 
 #### Leave Flow Diagram
 
-![Interest Group leave flow diagram](https://lh3.googleusercontent.com/ugiogEbsYTXXqOoPIS-eUzLX0UkqWLyo0BncM6vYLtYVnANxK0KJ8rrGVjrg8eN2qWn_S85OvUfEqalx_AnfzzM_Hf-__mEop3dDcxzqyPweiCfiZewJh3mu7Vmf0Z6aSaYI-QdFClQMNPGAvab9ROG6CQP8Loaj2IpXxDcpOgevFE0zEjIzvDd9HYSc9mRtCaNBbmRHayd9YevhtkR0vNhjBCd5hCJJ6xcp7t-zehHajpYF4bDxnWSs-frybBAbfq_VRr7p1cxXpS325XHf3s214Mj_eHaJQbK3qIB9ZgUG9LzMqZ98VzoI6EaxtNb6PECUAiPSTh9xB99Xlj8Y6L4dAZ93PbnEk1nDAybo_BVeam3CPR9uSxa06MklVj8IL88Kr-XDfxuWUiHX5ebDIksJIkhuXNopXLo8JUuoxrLDp31P8jLRY0yLmCjnDJFGJvbhjDxwdxZ_U10Yay7eD3qUXscwkDLua0bKSzeB1BGUAXW05yEslz48B6t2KXck1PGQJOeREi4HTQeG8YUPQwDCDlsmzOCPVjAEyt9DBRdkNu190Zv6_wrTP_d5CPMeJCOb1-qmbdsxD45vsXFgqeMVW1QNcUiqfhC-TxyIsLNAVaRFy1VjhDs1fdzy7o92dV2v3AMOQfg-Wnhuc8aBF4wT6w1g7If3I_zjFzaf7iPTnTtG2TuXM65J2Z_1m_EhBFI4RK9E9VwMycG7Kh95XBs=w900-h590-no?authuser=0)
+![Interest Group leave flow diagram](https://i.imgur.com/TLVkB5W.png)
 
 #### Validation
 
